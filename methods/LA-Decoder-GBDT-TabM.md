@@ -8,6 +8,8 @@
 
 [查看原图 PNG](../figures/new_experiment_preview/GSE211862_panel1_Ascl1_CatBoost_seed42.png) · [查看矢量图 SVG](../figures/new_experiment_preview/GSE211862_panel1_Ascl1_CatBoost_seed42.svg) · [查看 PDF](../figures/new_experiment_preview/GSE211862_panel1_Ascl1_CatBoost_seed42.pdf) · [查看数据与来源](../figures/new_experiment_preview/source.json)
 
+[返回结果表](../results_table.md) · [查看全部图片](../figures/README.md)
+
 ## 新实验参数
 
 | 项目 | 当前设置 |
