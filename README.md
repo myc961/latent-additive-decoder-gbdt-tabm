@@ -15,3 +15,8 @@ GSE211862 完整 12 个冻结方向的 LatentAdditive 解码器扩展实验。
 ![GSE211862 panel1 Ascl1 CatBoost seed42](figures/new_experiment_preview/GSE211862_panel1_Ascl1_CatBoost_seed42.png)
 
 左侧是新实验参数，中间是可见验证散点，右侧是训练与验证损失曲线。
+
+## 结果表
+
+- [新实验结果表](results_table.md)
+- [全部图片](figures/README.md)
